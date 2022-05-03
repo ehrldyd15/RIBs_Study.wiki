@@ -43,8 +43,10 @@
 
 
 ## 참고자료
+
+원본 : https://ios-development.tistory.com/419?category=976659
+
 uber 개발자: https://eng.uber.com/new-rider-app-architecture/
 
 개념: https://github.com/uber/RIBs/wiki
 
-기타 : https://ios-development.tistory.com/419?category=976659
