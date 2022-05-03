@@ -47,4 +47,4 @@ uber 개발자: https://eng.uber.com/new-rider-app-architecture/
 
 개념: https://github.com/uber/RIBs/wiki
 
-기타 : https://afsdzvcx123.tistory.com/entry/GitHub-%EA%B9%83%ED%97%88%EB%B8%8C-GitHub-%EA%B9%83-%ED%97%88%EB%B8%8C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%98%AC%EB%A6%AC%EA%B8%B0
+기타 : https://ios-development.tistory.com/419?category=976659
