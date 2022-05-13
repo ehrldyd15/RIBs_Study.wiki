@@ -24,6 +24,8 @@
 
 ## RIB 트리
 
+1. 로그인 기능: 로그인이 안된 화면이므로 LoggedOut 트리가 붙어있는 상태
+
 <img width="738" alt="스크린샷 2022-05-13 오후 2 17 22" src="https://user-images.githubusercontent.com/46097621/168216013-a4a01922-f131-4609-b437-ea2f4514805d.png">
 
 <img width="775" alt="스크린샷 2022-05-13 오후 2 17 29" src="https://user-images.githubusercontent.com/46097621/168216016-63971c36-2a48-45eb-b8cd-c78e697c8019.png">
