@@ -22,6 +22,13 @@
  - Presenter: translation logic(Interactor <-> View)
    View로직이 필요할때만 추가되는 컴포넌트
 
+## RIB 트리
+
+<img width="738" alt="스크린샷 2022-05-13 오후 2 17 22" src="https://user-images.githubusercontent.com/46097621/168216013-a4a01922-f131-4609-b437-ea2f4514805d.png">
+
+<img width="775" alt="스크린샷 2022-05-13 오후 2 17 29" src="https://user-images.githubusercontent.com/46097621/168216016-63971c36-2a48-45eb-b8cd-c78e697c8019.png">
+
+<img width="776" alt="스크린샷 2022-05-13 오후 2 17 34" src="https://user-images.githubusercontent.com/46097621/168216022-dd640027-b00a-460c-9eed-bf1a400dbe82.png">
 
 
 ### 참고자료
