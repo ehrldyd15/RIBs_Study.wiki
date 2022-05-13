@@ -37,6 +37,20 @@
 
 <img width="776" alt="스크린샷 2022-05-13 오후 2 17 34" src="https://user-images.githubusercontent.com/46097621/168216022-dd640027-b00a-460c-9eed-bf1a400dbe82.png">
 
+## Scope
+
+1. 상속의 개념과 유사하게 child에서는 parent의 내용을 그대로 받아서 사용 가능
+ - 상속 개념: parent RIB에서 authToken획득 -> children RIB에서 authToken이 존재하는지 if체크 X, 당연히 있다고 가정하고 작업 가능
+ - isolation: coupling이 감소
+
+2. State관리는 scope를 이용하여 관리 (isolation)
+ - child RIB에서는 parent RIB의 내용을 이미 가지고 있다고 가정하고 작업 
+
+
+
+
+
+
 
 ### 참고자료
 
