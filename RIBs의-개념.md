@@ -46,7 +46,13 @@
 2. State관리는 scope를 이용하여 관리 (isolation)
  - child RIB에서는 parent RIB의 내용을 이미 가지고 있다고 가정하고 작업 
 
+<img width="690" alt="스크린샷 2022-05-13 오후 3 28 24" src="https://user-images.githubusercontent.com/46097621/168224587-02f3d31f-7d2a-4754-85f3-ce958cecfe7c.png">
 
+<img width="718" alt="스크린샷 2022-05-13 오후 3 28 33" src="https://user-images.githubusercontent.com/46097621/168224594-52567af6-fcc5-4bdb-9344-f78c96b1b8eb.png">
+
+<img width="727" alt="스크린샷 2022-05-13 오후 3 28 44" src="https://user-images.githubusercontent.com/46097621/168224600-e32e4869-f534-482d-abe9-ed4c08727fc8.png">
+
+<img width="606" alt="스크린샷 2022-05-13 오후 3 28 49" src="https://user-images.githubusercontent.com/46097621/168224604-455a5ee5-c9ea-47ed-a21d-d347ce701dcb.png">
 
 
 
